@@ -1,0 +1,1 @@
+export const CATEGORIES = ['grooming', 'walking', 'boarding', 'sitting', 'veterinary', 'daycare']

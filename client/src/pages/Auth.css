@@ -1,0 +1,45 @@
+.auth-page { padding: 2.5rem 0 3rem; }
+.auth-card { display: grid; grid-template-columns: 0.9fr 1.1fr; max-width: 900px; margin: 0 auto; overflow: hidden; box-shadow: var(--shadow-md); }
+
+.auth-side {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  padding: 2.5rem;
+  text-align: center;
+  background: linear-gradient(160deg, var(--peach), var(--pink) 55%, var(--lavender));
+}
+.auth-side .hand { font-size: 1.9rem; line-height: 1.1; }
+.auth-side p { color: var(--text); font-size: 0.92rem; max-width: 240px; }
+.auth-emoji { font-size: 4.5rem; }
+
+.auth-form { display: flex; flex-direction: column; gap: 1.1rem; padding: 2.5rem; }
+.auth-form > p { margin-top: -0.6rem; }
+.auth-form label { display: flex; flex-direction: column; gap: 0.4rem; font-size: 0.86rem; font-weight: 600; }
+.auth-form .btn { margin-top: 0.4rem; }
+
+.pw-wrap { position: relative; }
+.pw-wrap .input { padding-right: 4.5rem; }
+.pw-toggle { position: absolute; right: 1rem; top: 50%; transform: translateY(-50%); font-size: 0.78rem; font-weight: 700; color: var(--coral); }
+
+.auth-row { display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap; }
+.auth-form label.check { flex-direction: row; align-items: center; gap: 0.5rem; font-weight: 500; }
+.check input { accent-color: var(--coral); width: 16px; height: 16px; }
+
+.alert { padding: 0.8rem 1rem; border-radius: var(--radius-md); background: #fdecea; color: var(--danger); font-size: 0.86rem; font-weight: 500; }
+.auth-switch { text-align: center; font-size: 0.88rem; }
+
+@media (max-width: 760px) {
+  .auth-card { grid-template-columns: 1fr; }
+  .auth-side { padding: 1.5rem; flex-direction: row; text-align: left; }
+  .auth-side p { display: none; }
+  .auth-emoji { font-size: 2.6rem; }
+  .auth-side .hand { font-size: 1.5rem; }
+  .auth-form { padding: 1.6rem 1.3rem; }
+}
+.auth-card.narrow { grid-template-columns: 1fr; max-width: 480px; }
+.auth-center { align-items: center; text-align: center; }
+.auth-center > p { margin-top: 0; }
+.auth-center .btn { width: 100%; }

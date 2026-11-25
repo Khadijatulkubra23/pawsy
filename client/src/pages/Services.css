@@ -1,0 +1,61 @@
+.services-hero {
+  text-align: center;
+  padding: 3.5rem 0 4rem;
+  background: linear-gradient(180deg, var(--peach-soft), var(--bg));
+}
+.services-hero p { margin: 0.6rem 0 1.8rem; }
+
+.search-bar {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  max-width: 520px;
+  margin: 0 auto;
+  padding: 0.35rem 1.2rem;
+  background: var(--surface);
+  border: 1.5px solid var(--beige);
+  border-radius: var(--radius-pill);
+  box-shadow: var(--shadow-sm);
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+.search-bar:focus-within { border-color: var(--coral); box-shadow: 0 0 0 4px rgba(232, 115, 111, 0.15); }
+.search-bar svg { color: var(--text-muted); flex-shrink: 0; }
+.search-bar input { flex: 1; border: none; background: none; padding: 0.7rem 0; outline: none; }
+
+.services-main { padding-bottom: 3rem; }
+
+.pills { display: flex; gap: 0.7rem; overflow-x: auto; padding: 0.4rem 0.2rem 1rem; scrollbar-width: none; }
+.pills::-webkit-scrollbar { display: none; }
+.pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  flex-shrink: 0;
+  padding: 0.6rem 1.2rem;
+  border-radius: var(--radius-pill);
+  background: var(--surface);
+  border: 1.5px solid var(--beige);
+  font-weight: 600;
+  font-size: 0.88rem;
+  transition: all 0.25s var(--ease);
+}
+.pill:hover { border-color: var(--coral); transform: translateY(-2px); }
+.pill.active { background: var(--coral); border-color: var(--coral); color: #fff; box-shadow: 0 6px 16px rgba(232, 115, 111, 0.3); }
+
+.filters { display: flex; flex-wrap: wrap; gap: 0.8rem; margin-bottom: 1.2rem; }
+.select { width: auto; min-width: 150px; padding: 0.6rem 1rem; font-size: 0.88rem; border-radius: var(--radius-pill); cursor: pointer; }
+
+.results-count { display: flex; align-items: center; gap: 1rem; margin-bottom: 1.2rem; font-size: 0.9rem; }
+.clear { color: var(--coral); font-weight: 600; font-size: 0.85rem; }
+.clear:hover { text-decoration: underline; }
+
+.empty { text-align: center; padding: 4rem 1rem; }
+.empty > span { font-size: 3.5rem; }
+.empty h3 { margin: 0.8rem 0 0.4rem; }
+.empty .btn { margin-top: 1.2rem; }
+
+.pagination { display: flex; justify-content: center; align-items: center; gap: 1.2rem; margin-top: 2.5rem; font-size: 0.9rem; }
+
+@media (max-width: 560px) {
+  .filters .select { flex: 1 1 calc(50% - 0.4rem); min-width: 0; }
+}
