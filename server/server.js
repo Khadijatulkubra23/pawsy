@@ -30,6 +30,10 @@ app.use(helmet())
 app.use(cors({ origin: (origin, cb) => cb(null, !origin || origins.includes(origin)) }))
 app.use(express.json({ limit: '120kb' }))
 
+app.get('/', (req, res) => {
+  res.json({ success: true, message: 'Pawsy API 🐾 Try /api/health' })
+})
+
 app.get('/api/health', (req, res) => {
   res.json({ success: true, message: 'Pawsy API is running 🐾' })
 })
